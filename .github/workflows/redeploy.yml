@@ -1,0 +1,36 @@
+name: Redeploy to Render
+
+# Manual one-click redeploy: GitHub > Actions > "Redeploy to Render" > Run workflow.
+# Setup: in Render open the service > Settings > Deploy Hook, copy the URL, then add it as
+# a repository secret named RENDER_DEPLOY_HOOK (Settings > Secrets and variables > Actions).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  redeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Render deploy hook
+        env:
+          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "Secret RENDER_DEPLOY_HOOK is not set. See the comment at the top of this file."
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST "$HOOK"
+          echo "Deploy requested."
+
+      - name: Wait for the live health check
+        run: |
+          for i in $(seq 1 30); do
+            if curl --fail --silent https://art-coverage-dashboard.onrender.com/health; then
+              echo; echo "Live and healthy."; exit 0
+            fi
+            sleep 10
+          done
+          echo "Health check did not pass within 5 minutes."; exit 1
