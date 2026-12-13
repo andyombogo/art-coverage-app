@@ -53,6 +53,10 @@ Regional trend storytelling that makes the dashboard feel analytical, not just d
 - JSON summary endpoint for lightweight sharing or integration.
 - Methodology panel that explains how missing point estimates are handled.
 
+## Use it as an AI agent skill
+
+The analysis logic is also packaged as `skill/art-coverage-analyst`, a SKILL.md skill that lets Claude Code, Codex or Cursor answer questions about WHO ART coverage with reproducible, offline numbers (rank, trend, country profile, target gaps, CSV export). Build the zip with `python tools/build_skill_zip.py`. Listing details are in `docs/agensi-pitch.md`.
+
 ## Local setup
 
 ```bash
@@ -92,8 +96,14 @@ Because CI is already in place, the Blueprint is configured to deploy only after
 - `templates/index.html`: dashboard layout
 - `static/styles.css`: app styling
 - `tests/test_app.py`: regression coverage for routes and data helpers
+- `skill/art-coverage-analyst/`: agent skill package (SKILL.md, script, references, examples)
+- `tools/build_skill_zip.py`: builds and validates the skill zip
+- `tests/test_skill.py`: verifies the skill script against the dashboard
 
 ## Data note
+
+Source: WHO Global Health Observatory, indicator HIV_ARTCOVERAGE. WHO data remains subject to the terms of the WHO site it came from, including attribution. This project is not affiliated with or endorsed by the World Health Organization. The agent skill package contains no WHO data; users supply their own export.
+
 
 The checked-in source file spans 2000 through 2023 and contains 4,656 WHO rows. After filtering to country observations with usable coverage values, the dashboard works with 3,407 records across 146 countries. When WHO publishes only low and high intervals without a central estimate, the dashboard uses the midpoint for comparative views while still surfacing the original interval in tables and hover states.
 

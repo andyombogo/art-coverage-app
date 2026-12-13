@@ -15,3 +15,5 @@ static/scatterplot.png
 static/art_coverage_map.html
 system.properties
 VERSION
+
+dist/
