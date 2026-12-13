@@ -55,7 +55,12 @@ Regional trend storytelling that makes the dashboard feel analytical, not just d
 
 ## Use it as an AI agent skill
 
-The analysis logic is also packaged as `skill/art-coverage-analyst`, a SKILL.md skill that lets Claude Code, Codex or Cursor answer questions about WHO ART coverage with reproducible, offline numbers (rank, trend, country profile, target gaps, CSV export). Build the zip with `python tools/build_skill_zip.py`. Listing details are in `docs/agensi-pitch.md`.
+The analysis logic is also packaged as [`skill/hiv-indicator-analyst`](skill/hiv-indicator-analyst), a SKILL.md skill that lets Claude Code, Codex or Cursor answer questions about WHO HIV indicators (country briefings, rankings, comparisons, target gaps, CSV export) with reproducible, offline numbers.
+
+- Install check: `python skill/hiv-indicator-analyst/scripts/art_coverage.py selfcheck`
+- Build the marketplace zip: `python tools/build_skill_zip.py`
+- Worked or not? [Open an install report](https://github.com/andyombogo/art-coverage-app/issues/new?template=skill-install-report.md)
+- Listing details: `docs/agensi-pitch.md`
 
 ## Local setup
 
@@ -96,7 +101,7 @@ Because CI is already in place, the Blueprint is configured to deploy only after
 - `templates/index.html`: dashboard layout
 - `static/styles.css`: app styling
 - `tests/test_app.py`: regression coverage for routes and data helpers
-- `skill/art-coverage-analyst/`: agent skill package (SKILL.md, script, references, examples)
+- `skill/hiv-indicator-analyst/`: agent skill package (SKILL.md, script, references, examples)
 - `tools/build_skill_zip.py`: builds and validates the skill zip
 - `tests/test_skill.py`: verifies the skill script against the dashboard
 

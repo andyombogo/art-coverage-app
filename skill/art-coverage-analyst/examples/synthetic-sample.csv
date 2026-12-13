@@ -1,9 +1,0 @@
-Location type,ParentLocation,SpatialDimValueCode,Location,Period,FactValueNumeric,FactValueNumericLow,FactValueNumericHigh
-Country,Testland Region,AAA,Alphaland,2022,70,60,80
-Country,Testland Region,BBB,Betaland,2022,40,30,50
-Country,Testland Region,CCC,Gammaland,2022,,50,60
-Country,Other Region,DDD,Deltaland,2022,95,90,98
-Country,Testland Region,AAA,Alphaland,2023,80,70,90
-Country,Testland Region,BBB,Betaland,2023,55,45,65
-Country,Testland Region,CCC,Gammaland,2023,60,50,70
-Country,Other Region,DDD,Deltaland,2023,96,92,99

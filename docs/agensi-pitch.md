@@ -1,4 +1,4 @@
-# Agensi listing pack: ART Coverage Analyst (free listing)
+# Agensi listing pack: HIV Indicator Analyst (free listing)
 
 Everything below is written to Agensi's published rules (Terms 6.2-6.4, creator checklist, security scan guide). Verify against the live dashboard form before submitting, since the submit form itself is login-gated and was not readable.
 
@@ -18,26 +18,26 @@ Everything below is written to Agensi's published rules (Terms 6.2-6.4, creator 
 
 ## Listing fields
 
-**Name:** art-coverage-analyst  (no "WHO" in the name: WHO's terms require written approval to use its name or emblem. Check it is not taken or 80% similar to another creator's)
+**Name:** hiv-indicator-analyst  (no "WHO" in the name: WHO's terms require written approval to use its name or emblem. Check it is not taken or 80% similar to another creator's)
 
-**Short pitch (one line):** Ask your agent about HIV treatment coverage by country and get cited, reproducible WHO numbers, not guesses.
+**Short pitch (one line):** Ask your agent for an HIV country briefing, ranking or comparison and get cited, reproducible numbers from a WHO export, not guesses.
 
 **Description (no outside links, no refund terms, per Terms 6.3/6.3a):**
 
-> Turns an ART coverage export from WHO's Global Health Observatory into accurate answers inside your agent. Not affiliated with or endorsed by WHO; bring your own export.
+> Turns an HIV indicator export from WHO's Global Health Observatory into accurate answers inside your agent. Not affiliated with or endorsed by WHO; bring your own export.
 >
 > What it does:
-> - Summarizes any year and region: country count, mean, median, highest, lowest, how many are at 90% and 95%, and change versus the prior year
-> - Ranks the top or bottom countries with WHO uncertainty intervals
-> - Profiles one country over time by name or ISO code
-> - Shows regional and global trends
-> - Finds the biggest year-over-year gains and declines
-> - Lists countries below a target (default 95%) with the gap in points
+> - Writes a country briefing: value and WHO interval, rank in region, change vs last year and 5 years ago, gap to the 90% ART coverage target, nearest regional peers
+> - Summarizes any year and region: mean, median, highest, lowest, and how many countries reach 90% and 95%
+> - Ranks the top or bottom countries and compares several countries over time
+> - Shows regional and global trends and the biggest year-over-year movers
+> - Lists countries below a target with the gap in points
+> - Handles percentage and count indicators, multi-indicator files, and sex or age breakdowns
 > - Exports any filtered slice to CSV
 >
-> Numbers come from a bundled offline script (Python standard library only, no API keys, no network), so every answer is reproducible. It flags midpoint estimates, warns that averages are unweighted, and will not overstate differences inside WHO intervals. Built for public health analysts, NGO and donor program staff, students, journalists and health-data developers.
+> Numbers come from a bundled offline script (Python standard library only, no API keys, no network), so every answer is reproducible. It flags midpoint estimates, warns that averages are unweighted, and will not overstate differences inside WHO intervals. A 30-second `selfcheck` command confirms the install. Built for public health analysts, NGO and donor program staff, students, journalists and health-data developers.
 
-**Tags:** hiv, public-health, who, data-analysis, global-health, epidemiology, csv, reporting
+**Tags:** hiv, art, public-health, data-analysis, global-health, epidemiology, csv, reporting
 
 **Category (closest fit on Agensi):** Data and analytics, or the nearest option shown on the form.
 
@@ -58,19 +58,25 @@ Be realistic: the audience is small and a capable agent can already run pandas o
 1. **Verified**: calculation logic is tested against a live production dashboard.
 2. **Safe defaults**: midpoint flags, unweighted-mean warnings, interval-aware wording. A generic agent will skip these.
 3. **Zero setup**: stdlib Python, no pip, no keys, runs offline.
-4. **Domain framing**: UNAIDS 95-95-95 targets, WHO region names, the shape of the GHO export.
+4. **Domain framing**: UNAIDS 95-95-95 targets (90% ART coverage benchmark), WHO region names, the shape of the GHO export.
 
-## Roadmap that raises price and sales
+## Roadmap
 
-- Add the other GHO HIV indicators (new infections, viral suppression, PMTCT) so one skill covers an HIV program briefing
-- A `brief` command that writes a one-page donor/board summary for a country
-- Chart output (inline SVG or text sparkline) for slides
-- Free "lite" skill plus a paid "pro" with briefs and multi-indicator support (a free listing drives traffic to the paid one)
-- Keep the Flask dashboard as the public demo; do not link it inside the listing text (not allowed), but put the Agensi link in the GitHub README
+Done: multi-indicator and breakdown support, `brief`, `compare`, `selfcheck`, install-report issue template, dashboard footer link.
+
+Honest limit: only ART coverage is verified on real WHO data. Next, download 2-3 other HIV country indicators (e.g. new infections, viral suppression, PMTCT coverage) from the GHO or data.who.int, run each command, and add a real-data test per indicator (kept out of the package). Then you can claim them in the listing.
+
+Later: a `slides` command producing a one-slide country summary, chart output, and a paid "pro" tier only if you pull from data.who.int datasets whose metadata allows it.
+
+## Funnel and install check
+
+- Dashboard footer has "Use in your AI agent". It links to the skill folder on GitHub now. When the Agensi listing is live, set the `SKILL_URL` environment variable on Render to the listing URL (no code change).
+- GitHub README links back to the dashboard and the skill; the listing text cannot carry outside links, so the README is where the Agensi link lives.
+- Install check: users run `selfcheck` (offline, no telemetry; telemetry would trip Agensi's network scan and is unethical without consent). Report-back is voluntary through the "Skill install report" issue template. Ask your first 5 users directly.
 
 ## Launch plan (from Agensi's own marketing guidance)
 
-1. 45-second screen recording: "Which African countries are below 95%?" answered end to end. Post on LinkedIn, X, and the public-health/data-science communities.
+1. 45-second screen recording: "Which African countries are below 90%?" answered end to end. Post on LinkedIn, X, and the public-health/data-science communities.
 2. Short how-to post: "Analyzing WHO HIV data with Claude Code in 3 prompts".
 3. Add an Agensi badge and a "Use as an agent skill" section to the GitHub README.
 4. Post on the Agensi Skill Request Board if a matching request exists.

@@ -1,4 +1,4 @@
-"""Build dist/art-coverage-analyst.zip for Agensi.
+"""Build dist/hiv-indicator-analyst.zip for Agensi.
 
 Rules enforced (from Agensi's creator checklist): exactly one top-level folder,
 SKILL.md at that folder's root, text files only, no OS junk or symlinks.
@@ -10,7 +10,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / "skill" / "art-coverage-analyst"
+SKILL = ROOT / "skill" / "hiv-indicator-analyst"
 OUT = ROOT / "dist" / f"{SKILL.name}.zip"
 JUNK = {".DS_Store", "Thumbs.db"}
 MAX_BYTES = 50 * 1024 * 1024

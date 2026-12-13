@@ -1,0 +1,9 @@
+Location type,ParentLocation,SpatialDimValueCode,Location,Period,FactValueNumeric,FactValueNumericLow,FactValueNumericHigh,IndicatorCode,Indicator
+Country,Testland Region,AAA,Alphaland,2022,70,60,80,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%)
+Country,Testland Region,BBB,Betaland,2022,40,30,50,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%)
+Country,Testland Region,CCC,Gammaland,2022,,50,60,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%)
+Country,Other Region,DDD,Deltaland,2022,95,90,98,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%)
+Country,Testland Region,AAA,Alphaland,2023,80,70,90,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%)
+Country,Testland Region,BBB,Betaland,2023,55,45,65,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%)
+Country,Testland Region,CCC,Gammaland,2023,60,50,70,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%)
+Country,Other Region,DDD,Deltaland,2023,96,92,99,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%)

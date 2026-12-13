@@ -1,0 +1,17 @@
+Location type,ParentLocation,SpatialDimValueCode,Location,Period,FactValueNumeric,FactValueNumericLow,FactValueNumericHigh,IndicatorCode,Indicator,Dim1
+Country,Testland Region,ALP,Alphaland,2022,70,63,77,SYN_COVERAGE,Synthetic coverage among adults (%),Both sexes
+Country,Testland Region,ALP,Alphaland,2023,80,72,88,SYN_COVERAGE,Synthetic coverage among adults (%),Both sexes
+Country,Testland Region,ALP,Alphaland,2022,75,68,82,SYN_COVERAGE,Synthetic coverage among adults (%),Female
+Country,Testland Region,ALP,Alphaland,2023,85,76,94,SYN_COVERAGE,Synthetic coverage among adults (%),Female
+Country,Testland Region,ALP,Alphaland,2022,65,58,72,SYN_COVERAGE,Synthetic coverage among adults (%),Male
+Country,Testland Region,ALP,Alphaland,2023,75,68,82,SYN_COVERAGE,Synthetic coverage among adults (%),Male
+Country,Testland Region,BET,Betaland,2022,40,36,44,SYN_COVERAGE,Synthetic coverage among adults (%),Both sexes
+Country,Testland Region,BET,Betaland,2023,50,45,55,SYN_COVERAGE,Synthetic coverage among adults (%),Both sexes
+Country,Testland Region,BET,Betaland,2022,45,40,50,SYN_COVERAGE,Synthetic coverage among adults (%),Female
+Country,Testland Region,BET,Betaland,2023,55,50,61,SYN_COVERAGE,Synthetic coverage among adults (%),Female
+Country,Testland Region,BET,Betaland,2022,35,32,38,SYN_COVERAGE,Synthetic coverage among adults (%),Male
+Country,Testland Region,BET,Betaland,2023,45,40,50,SYN_COVERAGE,Synthetic coverage among adults (%),Male
+Country,Testland Region,ALP,Alphaland,2022,1000,900,1100,SYN_COUNT,Synthetic number of new cases,
+Country,Testland Region,ALP,Alphaland,2023,1200,1080,1320,SYN_COUNT,Synthetic number of new cases,
+Country,Testland Region,BET,Betaland,2022,350,315,385,SYN_COUNT,Synthetic number of new cases,
+Country,Testland Region,BET,Betaland,2023,300,270,330,SYN_COUNT,Synthetic number of new cases,
