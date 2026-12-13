@@ -8,6 +8,7 @@
 
 [![Live on Render](https://img.shields.io/badge/Live%20Demo-Render-0b6e69?style=for-the-badge)](https://art-coverage-dashboard.onrender.com)
 [![CI](https://img.shields.io/github/actions/workflow/status/andyombogo/art-coverage-app/python-app.yml?branch=master&style=for-the-badge&label=CI)](https://github.com/andyombogo/art-coverage-app/actions/workflows/python-app.yml)
+[![Get the AI skill on Agensi](https://img.shields.io/badge/AI%20Skill-Get%20it%20free%20on%20Agensi-6d28d9?style=for-the-badge)](https://www.agensi.io/skills/hiv-indicator-analyst)
 
 Interactive Flask dashboard for exploring WHO antiretroviral therapy (ART) coverage estimates by country, region, and year.
 
@@ -53,14 +54,20 @@ Regional trend storytelling that makes the dashboard feel analytical, not just d
 - JSON summary endpoint for lightweight sharing or integration.
 - Methodology panel that explains how missing point estimates are handled.
 
-## Use it as an AI agent skill
+## Ask your AI agent about HIV data, free
 
-The analysis logic is also packaged as [`skill/hiv-indicator-analyst`](skill/hiv-indicator-analyst), a SKILL.md skill that lets Claude Code, Codex or Cursor answer questions about WHO HIV indicators (country briefings, rankings, comparisons, target gaps, CSV export) with reproducible, offline numbers.
+Stop squinting at charts. **[HIV Indicator Analyst](https://www.agensi.io/skills/hiv-indicator-analyst)** is a free agent skill, live on Agensi, that lets Claude Code, Codex or Cursor answer straight from a WHO export:
 
-- Install check: `python skill/hiv-indicator-analyst/scripts/art_coverage.py selfcheck`
-- Build the marketplace zip: `python tools/build_skill_zip.py`
-- Worked or not? [Open an install report](https://github.com/andyombogo/art-coverage-app/issues/new?template=skill-install-report.md)
-- Listing details: `docs/agensi-pitch.md`
+> "Brief me on Kenya." "Which African countries are below the 90% ART target?" "Compare Kenya, Uganda and Rwanda since 2015."
+
+- **Cited and reproducible:** numbers come from a bundled offline script, not from the model's memory
+- **Careful by default:** flags midpoint estimates, warns that averages are unweighted, and won't overstate differences inside WHO intervals
+- **Zero setup:** Python standard library only, no API keys, no network
+- **Built from this dashboard:** same calculations, test-verified against it
+
+**[Get it free on Agensi](https://www.agensi.io/skills/hiv-indicator-analyst)**, then run the 30-second check: `python scripts/art_coverage.py selfcheck`
+
+Source: [`skill/hiv-indicator-analyst`](skill/hiv-indicator-analyst). Rebuild the zip with `python tools/build_skill_zip.py`. Worked or not? [Open an install report](https://github.com/andyombogo/art-coverage-app/issues/new?template=skill-install-report.md). Not affiliated with or endorsed by WHO.
 
 ## Local setup
 

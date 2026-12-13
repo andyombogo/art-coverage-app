@@ -30,8 +30,7 @@ from dashboard.visuals import (
 
 LIVE_APP_URL = os.environ.get("LIVE_APP_URL", "https://art-coverage-dashboard.onrender.com")
 REPO_URL = "https://github.com/andyombogo/art-coverage-app"
-# Point SKILL_URL at the Agensi listing once it is live (set the env var on Render).
-SKILL_URL = os.environ.get("SKILL_URL", f"{REPO_URL}/tree/master/skill/hiv-indicator-analyst")
+SKILL_URL = os.environ.get("SKILL_URL", "https://www.agensi.io/skills/hiv-indicator-analyst")
 
 
 def create_app() -> Flask:

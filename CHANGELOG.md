@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Skill approved and live on Agensi; README and dashboard footer now link to the listing
 - Add `skill/hiv-indicator-analyst`, an agent skill (SKILL.md plus offline script) extracted from the dashboard logic
 - Widen the skill to any WHO GHO country indicator: multi-indicator files, sex/age breakdowns, count indicators, and new `brief`, `compare`, `indicators` and `selfcheck` commands
 - Add dashboard footer link to the skill (override with `SKILL_URL`) and an install-report issue template
